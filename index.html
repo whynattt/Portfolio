@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Junior Developer Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">MyPortfolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <button
+            class="btn btn-sm btn-outline-primary ms-lg-3"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle dark and light mode"
+          >
+            <i class="bi bi-moon-stars me-1"></i>Theme
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7 fade-in-section">
+            <p class="text-uppercase fw-semibold hero-small">Hello, I am</p>
+            <h1 class="display-5 fw-bold mb-3">Nathan Joshua Lavarias</h1>
+            <h2 class="h4 mb-3">
+              <span id="typingText" class="typing-text"></span>
+            </h2>
+            <p class="lead text-muted mb-4">
+              Junior Software Developer passionate about building clean,
+              user-friendly, and practical web applications.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#" class="btn btn-primary btn-lg">Download Resume</a>
+              <a href="#projects" class="btn btn-outline-primary btn-lg"
+                >View Projects</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-5 fade-in-section">
+            <div class="profile-placeholder text-center">
+              <img src="pfp.jpg" alt="Profile Picture" class="img-fluid rounded-circle">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 section-bg">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 fade-in-section">
+            <h2 class="section-title mb-4">About Me</h2>
+            <p class="mb-3">
+              I am currently an IT student with a strong interest in software
+              development and web technologies. I enjoy learning new tools,
+              solving coding challenges, and transforming ideas into functional
+              applications.
+            </p>
+            <p class="mb-0">
+              As an aspiring developer, I am focused on improving my technical
+              skills, writing clean code, and gaining experience through
+              projects that create real value.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+      <div class="container">
+        <div class="fade-in-section">
+          <h2 class="section-title mb-4">Skills</h2>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <h5 class="mb-3">Programming Languages</h5>
+              <div class="skill-item mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>PHP</span><span>75%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" data-width="75"></div>
+                </div>
+              </div>
+              <div class="skill-item mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>C#</span><span>70%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" data-width="70"></div>
+                </div>
+              </div>
+              <div class="skill-item mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>Java</span><span>68%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" data-width="68"></div>
+                </div>
+              </div>
+              <div class="skill-item mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>JavaScript</span><span>80%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-item mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>HTML</span><span>85%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between">
+                  <span>CSS</span><span>82%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" data-width="82"></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <h5 class="mb-3">Frameworks</h5>
+              <div class="framework-grid">
+                <div class="framework-card">
+                  <i class="bi bi-box"></i>
+                  <span>Laravel</span>
+                </div>
+                <div class="framework-card">
+                  <i class="bi bi-diagram-3"></i>
+                  <span>Django</span>
+                </div>
+                <div class="framework-card">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="ide-logo">
+                  <span>VS Code</span>
+                </div>
+                <div class="framework-card">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" class="ide-logo">
+                  <span>Visual Studio</span>
+                </div>
+                <div class="framework-card">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Unity_Technologies_logo.svg" alt="Unity" class="ide-logo">
+                  <span>Unity</span>
+                </div>
+                <div class="framework-card">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Eclipse-Luna-Logo.svg" alt="Eclipse IDE" class="ide-logo">
+                  <span>Eclipse IDE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 section-bg">
+      <div class="container">
+        <div class="fade-in-section">
+          <h2 class="section-title mb-4">Projects</h2>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="card project-card h-100">
+                <img
+                  src="https://via.placeholder.com/600x350?text=Project+Image"
+                  class="card-img-top"
+                  alt=""
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <img src="https://laravel.com/img/logomark.min.svg" alt="Laravel" class="tech-logo me-2" style="width: 24px; height: 24px;">
+                    <h5 class="card-title mb-0">Project Title 1</h5>
+                  </div>
+                  <p class="card-text flex-grow-1">
+                    I created a E commerce website using Laravel
+                  </p>
+                  <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                    <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="card project-card h-100">
+                <img
+                  src="https://via.placeholder.com/600x350?text=Project+Image"
+                  class="card-img-top"
+                  alt=""
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <img src="https://static.djangoproject.com/img/logos/django-logo-negative.png" alt="Django" class="tech-logo me-2" style="width: 24px; height: 24px;">
+                    <h5 class="card-title mb-0">Project Title 2</h5>
+                  </div>
+                  <p class="card-text flex-grow-1">
+                    I created a Management System using Django
+                  </p>
+                  <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                    <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="card project-card h-100">
+                <img
+                  src="https://via.placeholder.com/600x350?text=Project+Image"
+                  class="card-img-top"
+                  alt=""
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Unity_Technologies_logo.svg" alt="Unity" class="tech-logo me-2" style="width: 24px; height: 24px;">
+                    <h5 class="card-title mb-0">Project Title 3</h5>
+                  </div>
+                  <p class="card-text flex-grow-1">
+                    Developed a 2D game using Unity and C#
+                  </p>
+                  <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                    <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7 fade-in-section">
+            <h2 class="section-title mb-4">Contact</h2>
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="Your name"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="your.email@example.com"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+          <div class="col-lg-5 fade-in-section">
+            <h3 class="h4 mb-3">Connect with me</h3>
+            <p class="text-muted">
+              You can also reach me through my social profiles.
+            </p>
+            <div class="social-links d-flex gap-3">
+              <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="mailto:your.email@example.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 text-center">
+      <p class="mb-0">&copy; 2026 Nathan Lavarias. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <button id="scrollTopBtn" class="btn btn-primary" aria-label="Scroll to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

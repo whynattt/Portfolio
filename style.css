@@ -1,0 +1,259 @@
+:root {
+  --bg-color: #e8f0e8;
+  --text-color: #1f2937;
+  --muted-color: #6b7280;
+  --primary-color: #daa520;
+  --secondary-bg: #d4edda;
+  --card-bg: #ffffff;
+  --nav-bg: rgba(232, 240, 232, 0.95);
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="dark"] {
+  --bg-color: #1a2e1a;
+  --text-color: #e5e7eb;
+  --muted-color: #9ca3af;
+  --primary-color: #ffd700;
+  --secondary-bg: #2e4d2e;
+  --card-bg: #2e4d2e;
+  --nav-bg: rgba(26, 46, 26, 0.95);
+  --shadow-color: rgba(0, 0, 0, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding-top: 72px;
+}
+
+.custom-navbar {
+  background-color: var(--nav-bg);
+  backdrop-filter: blur(6px);
+}
+
+.nav-link,
+.navbar-brand {
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+  color: var(--primary-color);
+}
+
+.hero-section {
+  min-height: calc(100vh - 72px);
+  background: linear-gradient(120deg, var(--secondary-bg), var(--bg-color));
+}
+
+.hero-small {
+  letter-spacing: 2px;
+  color: var(--primary-color);
+}
+
+.typing-text {
+  color: var(--primary-color);
+  border-right: 2px solid var(--primary-color);
+  padding-right: 6px;
+  white-space: nowrap;
+}
+
+.profile-placeholder {
+  background-color: var(--secondary-bg);
+  border: 2px dashed var(--muted-color);
+  border-radius: 16px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted-color);
+}
+
+.section-title {
+  position: relative;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background-color: var(--primary-color);
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  border-radius: 4px;
+}
+
+.section-bg {
+  background-color: var(--secondary-bg);
+}
+
+.progress {
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--secondary-bg);
+}
+
+[data-theme="dark"] .progress {
+  background-color: #3a4a3a;
+}
+
+.progress-bar {
+  width: 0;
+  transition: width 1s ease;
+  background: linear-gradient(90deg, var(--primary-color), var(--primary-color));
+}
+
+.framework-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.framework-card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  padding: 1.25rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.framework-card i,
+.framework-card .ide-logo {
+  display: block;
+  margin: 0 auto 0.75rem;
+}
+
+.framework-card i {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+}
+
+.framework-card .ide-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.framework-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-card {
+  background-color: var(--card-bg);
+  border: none;
+  box-shadow: 0 6px 18px var(--shadow-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 24px var(--shadow-color);
+}
+
+.btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Bootstrap Button Overrides */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  opacity: 0.9;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.tech-logo {
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.social-links a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--secondary-bg);
+  color: var(--text-color);
+  font-size: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+footer {
+  background-color: var(--secondary-bg);
+  color: var(--muted-color);
+}
+
+#scrollTopBtn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.form-control,
+.form-control:focus {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: var(--nav-bg);
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+  }
+}
